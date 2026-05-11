@@ -1,4 +1,5 @@
 import type { CSSProperties } from "react";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 const services = [
   {
@@ -29,7 +30,7 @@ const cases = [
 
 export default function Home() {
   return (
-    <main>
+    <><main>
       <header className="site-header">
         <a className="brand" href="#top" aria-label="一序首页">
           <span className="brand-mark">序</span>
@@ -154,6 +155,6 @@ export default function Home() {
         </div>
         <a className="button primary light" href="mailto:hello@example.com">hello@example.com</a>
       </section>
-    </main>
+    </main><SpeedInsights /></>
   );
 }
