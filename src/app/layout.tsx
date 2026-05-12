@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "一序 | 企业定制化软件开发",
+  title: "一序 | 李峰的企业软件产品化服务",
   description:
-    "一序专注企业定制化系统、业务流程数字化、数据看板与自动化工具开发。",
+    "一序提供企业业务系统、研发交付平台、证书资产巡检、教育咨询后台与物联网数据平台的产品设计和全栈开发服务。",
 };
 
 export default function RootLayout({
